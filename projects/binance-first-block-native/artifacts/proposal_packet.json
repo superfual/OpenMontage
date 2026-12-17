@@ -1,0 +1,224 @@
+{
+  "version": "1.0",
+  "concept_options": [
+    {
+      "id": "c1",
+      "title": "THE FIRST BLOCK",
+      "hook": "One block. Two cities. A future built together.",
+      "narrative_structure": "story",
+      "visual_approach": "Original 30s story: wide divide, macro cube fully seats, low tracking bridge locks section by section, aerial lit network, human crossing, bespoke brand reveal.",
+      "target_duration_seconds": 30,
+      "target_platform": "generic",
+      "tone": "Tension → physical chain reaction → earned hope",
+      "key_points": [
+        "Visible beginning and completed mechanical action rather than a camera zoom.",
+        "Consistent builder, warm gold line, network and community."
+      ],
+      "core_message": "The future is something we build.",
+      "why_this_works": "Preserves the previous script while matching actions across cuts (Adobe), grounded weight (NSBA), and dynamic contrast (Sound on Sound)."
+    },
+    {
+      "id": "c2",
+      "title": "ONE HUMAN DECISION",
+      "hook": "Everything changes when his hand moves.",
+      "narrative_structure": "journey",
+      "visual_approach": "Same story beats shown close at hand, face, metal, ending in one wide city reveal; intimate to expansive.",
+      "target_duration_seconds": 30,
+      "target_platform": "generic",
+      "tone": "Intimacy → payoff",
+      "why_this_works": "Macro detail, silence before impact and match on action make agency legible."
+    },
+    {
+      "id": "c3",
+      "title": "ACROSS THE DIVIDE",
+      "hook": "The path does not exist. Then it does.",
+      "narrative_structure": "problem_solution",
+      "visual_approach": "Same story reordered by camera energy: aerial descent towards chasm, kinetic construction reveal, quiet human crossing; stronger scale as primary visual language.",
+      "target_duration_seconds": 30,
+      "target_platform": "generic",
+      "tone": "Wonder → scale → resolution",
+      "why_this_works": "Spatial viewpoint changes rather than digital push-ins give scale; rising orchestral dynamics make the reveal land."
+    }
+  ],
+  "selected_concept": {
+    "concept_id": "c1",
+    "rationale": "The user requested the existing script unchanged, executed using the original OpenMontage architecture.",
+    "modifications": [
+      "Motion must physically complete, no slideshow fallback.",
+      "Keep original V2 30s timing; no synthetic TTS or synth score from rejected versions. Confirm narration and audio plan at script gate."
+    ]
+  },
+  "production_plan": {
+    "pipeline": "cinematic",
+    "stages": [
+      {
+        "stage": "research",
+        "tools": [],
+        "approach": "Completed: real craft, construction and licensed audio references."
+      },
+      {
+        "stage": "proposal",
+        "tools": [],
+        "approach": "Pending: choose motion provider and composition runtime; no new video spend."
+      },
+      {
+        "stage": "script",
+        "tools": [],
+        "approach": "Restore the V2 30-second six-beat script. Do not start until proposal approved."
+      },
+      {
+        "stage": "scene_plan",
+        "tools": [],
+        "approach": "Define start/end poses, physical completion, camera travel, cut points and a hero shot acceptance test."
+      },
+      {
+        "stage": "assets",
+        "tools": [
+          {
+            "tool_name": "video_selector",
+            "role": "Select an explicitly approved configured motion generation provider; never route to images",
+            "available": false
+          },
+          {
+            "tool_name": "wan_video",
+            "role": "Conditional free Kaggle GPU option, Wan2.2 TI2V 5B; check 40GB disk, memory and exact model support first",
+            "provider": "wan",
+            "available": false
+          },
+          {
+            "tool_name": "veo_video",
+            "role": "Conditional premium API choice; external Gemini app entitlement is not an API key",
+            "provider": "veo",
+            "available": false
+          },
+          {
+            "tool_name": "blender_world",
+            "role": "Conditional local deterministic 3D alternative requiring production-tier textured assets and continuity checks",
+            "provider": "blender",
+            "available": true
+          }
+        ],
+        "approach": "Only one 3–5 second hero action sample before a batch. Use existing project images only as references, not substitute video. Import separately generated genuine footage if explicitly approved."
+      },
+      {
+        "stage": "edit",
+        "tools": [],
+        "approach": "Compose actual action matches, music and foley with cuts motivated by visible motion."
+      },
+      {
+        "stage": "compose",
+        "tools": [
+          {
+            "tool_name": "video_compose",
+            "role": "Native composition engine, lock runtime at approval",
+            "available": true
+          },
+          {
+            "tool_name": "audio_mixer",
+            "role": "Native audio balance and mixing",
+            "available": true
+          },
+          {
+            "tool_name": "color_grade",
+            "role": "Restrained graphite/gold grade",
+            "available": true
+          }
+        ],
+        "approach": "Proposed HyperFrames atelier for one-off title reveal; Remotion is not installed on the current workspace; FFmpeg only for packaging if approved. Verify all motion sources and final output."
+      },
+      {
+        "stage": "publish",
+        "tools": [],
+        "approach": "Manual user review and credit, no auto-posting."
+      }
+    ],
+    "delivery_promise": {
+      "promise_type": "motion_led",
+      "motion_required": true,
+      "source_required": false,
+      "tone_mode": "cinematic",
+      "quality_floor": "presentable",
+      "approved_fallback": null
+    },
+    "renderer_family": "cinematic-trailer",
+    "composition_mode": "atelier",
+    "art_direction": "A single gold energy seam connects the macro lock to the city network. Photoreal graphite architecture and controlled fog; alternating human scale and monumental perspective; real action-match cuts and a tailored logo reveal. No stock template text cards, no still substitutes.",
+    "taste_profile": {
+      "design_read": "Premium original industrial science fiction contest commercial with convincing mechanical action and human payoff",
+      "visual_variance": 7,
+      "motion_intensity": 8,
+      "information_density": 2,
+      "palette_discipline": "85% graphite, winter steel, mist; 15% warm gold, growing toward the reveal",
+      "layout_variation": "Wide, macro, low tracking, aerial, intimate crossing, restrained end title",
+      "reference_strategy": "Use five existing original keyframes as identity anchors; exact start/end movement checks; official brand guide before publish",
+      "anti_patterns": [
+        "Static concept slides",
+        "Digital zoom posing as physical motion",
+        "Uncompleted mechanical events",
+        "Synthetic voice/score from previous rejected cut"
+      ],
+      "quality_gates": [
+        "Visible cube seating and lock",
+        "Bridge fully joins; no morphing",
+        "Stable character and environment",
+        "No batch until hero sample approved"
+      ]
+    },
+    "music_source": {
+      "source_type": "bring_your_own",
+      "track_path": "scripts/fual_cinema/v4/assets/titan_18s.m4a",
+      "mood_direction": "Titan by Scott Buckley CC BY 4.0 as a source reference; use a verified 30s excerpt of the full track plus real or provider-native impact/ambience, not synthetic beeps. If rules exclude licensed music, resolve an alternative before generating.",
+      "estimated_cost_usd": 0
+    },
+    "quality_tradeoffs": [
+      {
+        "tradeoff": "Free Wan2.2 in Kaggle vs unconfigured paid cloud video provider",
+        "recommendation": "Run only a native provider preflight first; no repeated batch or paid charge without approval.",
+        "quality_impact": "Wan2.2 may be slow on T4 and more motion may not be enough. Paid API quality is still not guaranteed."
+      },
+      {
+        "tradeoff": "HyperFrames atelier vs Remotion vs simple FFmpeg",
+        "recommendation": "HyperFrames atelier currently discoverable; Remotion native cinema scene stack unavailable until dependencies installed. FFmpeg cannot generate shots.",
+        "quality_impact": "Atelier is bespoke; templates save time but may repeat generic look."
+      }
+    ],
+    "decision_log_ref": "projects/binance-first-block-native/decision_log.json"
+  },
+  "cost_estimate": {
+    "total_estimated_usd": 0,
+    "line_items": [
+      {
+        "tool": "OpenMontage native research/preflight",
+        "operation": "Planning completed, no paid calls",
+        "quantity": 1,
+        "estimated_usd": 0
+      },
+      {
+        "tool": "wan_video",
+        "operation": "One conditional local GPU sample if resources and user approval permit",
+        "quantity": 1,
+        "estimated_usd": 0,
+        "notes": "No paid API; Kaggle GPU time and model weight download required. Full cloud cost not estimated or authorized."
+      },
+      {
+        "tool": "video_compose",
+        "operation": "Local composition after approved motion clips",
+        "quantity": 1,
+        "estimated_usd": 0
+      }
+    ],
+    "budget_cap_usd": 0,
+    "budget_verdict": "within_budget"
+  },
+  "approval": {
+    "status": "pending",
+    "user_notes": "Concept selected in user request. Await user decision on provider and actual runtime; no new generation has been performed."
+  },
+  "metadata": {
+    "preflight_status": "blocked for video AI generation (0/36 configured in local CPU workspace). Kaggle GPU/API entitlement needs its own audit.",
+    "source_keyframes": "scripts/fual_cinema/v2/keyframes",
+    "approved_motion_proof": "scripts/fual_cinema/v4/assets/scene_03_approved.mp4",
+    "full_cost": "Conditional $0 in API fees on free local or existing subscription route, not guaranteed; paid options require exact quote.",
+    "original_timeline": "0–5 divide, 5–10 block, 10–16 chain, 16–22 network, 22–26 community, 26–30 brand."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "version": "1.0",
+  "topic": "THE FIRST BLOCK — a 30-second original cinematic Binance contest film; first block connects two cities.",
+  "research_date": "2026-12-18",
+  "landscape": {
+    "existing_content": [
+      {
+        "title": "NSBA steel bridge construction",
+        "url": "https://www.aisc.org/globalassets/nsba/technical-documents/reducing-time-for-steel-bridge-construction.pdf",
+        "source": "technical or craft reference",
+        "angle": "Mechanical movement: load-bearing guidance, deliberate sequential launch",
+        "what_it_covers": "Mechanical movement: load-bearing guidance, deliberate sequential launch"
+      },
+      {
+        "title": "Adobe continuity editing",
+        "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+        "source": "technical or craft reference",
+        "angle": "Match on action, eye trace and gold seam continuity",
+        "what_it_covers": "Match on action, eye trace and gold seam continuity"
+      },
+      {
+        "title": "Camera Movement",
+        "url": "https://screenshakespeare.org/cinematography/camera-movement/",
+        "source": "technical or craft reference",
+        "angle": "Dolly and crane as spatial storytelling, not digital enlargement",
+        "what_it_covers": "Dolly and crane as spatial storytelling, not digital enlargement"
+      },
+      {
+        "title": "Sound on Sound design for visual media",
+        "url": "https://www.soundonsound.com/techniques/sound-design-visual-media-radio",
+        "source": "technical or craft reference",
+        "angle": "Silence and dynamic contrast before the first mechanical impact",
+        "what_it_covers": "Silence and dynamic contrast before the first mechanical impact"
+      },
+      {
+        "title": "Titan — Scott Buckley",
+        "url": "https://www.scottbuckley.com.au/library/titan/",
+        "source": "technical or craft reference",
+        "angle": "Orchestral dynamics and licensed score with attribution",
+        "what_it_covers": "Orchestral dynamics and licensed score with attribution"
+      }
+    ],
+    "saturated_angles": [
+      "Unmotivated Ken Burns movement on concept art",
+      "Generic neon city fly-through without visible cause and effect",
+      "Unmotivated logos and oversized titles"
+    ],
+    "underserved_gaps": [
+      "Make one human decision produce a tangible, visibly completed action: block seats, bridge assembles, people cross."
+    ]
+  },
+  "data_points": [
+    {
+      "claim": "Real incremental steel bridge launching uses guided, sequential motion; borrow the mass and momentum, not the actual bridge design.",
+      "source_url": "https://www.aisc.org/globalassets/nsba/technical-documents/reducing-time-for-steel-bridge-construction.pdf",
+      "source_name": "NSBA steel bridge construction",
+      "credibility": "primary_source",
+      "usable_as": "mechanical movement and sound design"
+    },
+    {
+      "claim": "A match on action connects two viewpoints of a continuous action.",
+      "source_url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "source_name": "Adobe continuity editing",
+      "credibility": "secondary_source",
+      "usable_as": "editing continuity"
+    },
+    {
+      "claim": "Titan is a licensed orchestral recording under CC BY 4.0 with attribution; confirm contest policy.",
+      "source_url": "https://www.scottbuckley.com.au/library/titan/",
+      "source_name": "Scott Buckley",
+      "credibility": "primary_source",
+      "usable_as": "music source"
+    },
+    {
+      "claim": "A tracking dolly and crane reveal change viewpoint and perceived depth; a zoom alone does not deliver the required spatial action.",
+      "source_url": "https://screenshakespeare.org/cinematography/camera-movement/",
+      "credibility": "secondary_source",
+      "usable_as": "camera language"
+    }
+  ],
+  "audience_insights": {
+    "common_questions": [
+      "Expected viewer question (creative hypothesis): What is the object in his hand?",
+      "Expected viewer question: Will the bridge really connect?",
+      "Expected viewer question: What does connection mean for people?"
+    ],
+    "misconceptions": [
+      {
+        "myth": "Film-quality concept stills and a soundtrack guarantee cinematic footage.",
+        "reality": "The rejected V4 shows they do not; the actions must physically complete.",
+        "source": "User feedback on V4"
+      }
+    ],
+    "knowledge_level": "Short-form international crypto community; no investment claims or product-function claims. This is a fictional metaphor."
+  },
+  "angles_discovered": [
+    {
+      "name": "The first block starts everything",
+      "hook": "A single small choice starts a chain reaction.",
+      "type": "narrative",
+      "why_now": "Preserves the user-approved original story; action matching and mechanical continuity correct the rejected V4.",
+      "grounded_in": [
+        "NSBA bridge launch",
+        "Adobe continuity editing"
+      ]
+    },
+    {
+      "name": "The hand that changes a city",
+      "hook": "A heavy mechanism holds its breath until one hand acts.",
+      "type": "narrative",
+      "why_now": "Intimate macro scale and momentary silence emphasize agency rather than generic spectacle.",
+      "grounded_in": [
+        "Sound on Sound",
+        "Adobe match cuts"
+      ]
+    },
+    {
+      "name": "Across the gap toward tomorrow",
+      "hook": "A moving viewpoint reveals an entire city reunited.",
+      "type": "narrative",
+      "why_now": "Contrast human scale with the crane reveal and hopeful landing.",
+      "grounded_in": [
+        "Camera Movement",
+        "Titan"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "description": "Guided bridge launching and the weight of steel sections; fictionalized engineering.",
+      "url": "https://www.aisc.org/globalassets/nsba/technical-documents/reducing-time-for-steel-bridge-construction.pdf",
+      "what_works": "Make alignment, connection and mechanical inertia readable."
+    },
+    {
+      "description": "Tracking and crane movement; original graphite/gold visual world.",
+      "url": "https://screenshakespeare.org/cinematography/camera-movement/",
+      "what_works": "Actual viewpoint motion creates scale."
+    },
+    {
+      "description": "Continuity editing; no copied film footage.",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "what_works": "Cut on the cube seating and the light pulse."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.aisc.org/globalassets/nsba/technical-documents/reducing-time-for-steel-bridge-construction.pdf",
+      "title": "NSBA steel bridge construction",
+      "used_for": "Mechanical movement: load-bearing guidance, deliberate sequential launch",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "title": "Adobe continuity editing",
+      "used_for": "Match on action, eye trace and gold seam continuity",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://screenshakespeare.org/cinematography/camera-movement/",
+      "title": "Camera Movement",
+      "used_for": "Dolly and crane as spatial storytelling, not digital enlargement",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.soundonsound.com/techniques/sound-design-visual-media-radio",
+      "title": "Sound on Sound design for visual media",
+      "used_for": "Silence and dynamic contrast before the first mechanical impact",
+      "reliability": "secondary"
+    },
+    {
+      "url": "https://www.scottbuckley.com.au/library/titan/",
+      "title": "Titan — Scott Buckley",
+      "used_for": "Orchestral dynamics and licensed score with attribution",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.binance.com/en-GB/press",
+      "title": "Binance newsroom",
+      "used_for": "Brand asset guide; confirm the symbol and contest conditions before publication",
+      "reliability": "primary"
+    },
+    {
+      "url": "https://www.adobe.com/vn_vi/creativecloud/video/discover/match-cut.html",
+      "title": "Adobe match cuts",
+      "used_for": "Action continuity at the hand, cube, slot, and bridge",
+      "reliability": "secondary"
+    }
+  ],
+  "research_summary": "Retain the original First Block story. The missing ingredient is causality: cube seats visibly, slabs lock and the path becomes passable. Use grounded mechanical momentum, coherent parallax, contrasting shot sizes, and real sound/score. Original reference keyframes constrain identity and palette; never use a still as a story clip.",
+  "metadata": {
+    "source_reality": "Five owned keyframes, approved 3s bridge proof, rejected V4 and licensed 18s audio excerpt; no approved complete moving film.",
+    "motion_required": true,
+    "search_queries_executed": 12,
+    "distribution": "X contest, vertical 9:16, 15–30 seconds; verify current official contest rules before publishing."
+  }
+}

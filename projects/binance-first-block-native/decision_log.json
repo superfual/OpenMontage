@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "project_id": "binance-first-block-native",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Production pipeline",
+      "options_considered": [
+        {
+          "option_id": "cinematic",
+          "label": "Official cinematic pipeline",
+          "score": 1,
+          "reason": "Matches motion-led contest commercial"
+        },
+        {
+          "option_id": "custom",
+          "label": "V1\u2013V4 standalone scripts",
+          "score": 0,
+          "reason": "Previously rejected motion",
+          "rejected_because": "User requested original architecture"
+        }
+      ],
+      "selected": "cinematic",
+      "reason": "Explicit user request to use original architecture",
+      "user_approved": true
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Story concept",
+      "options_considered": [
+        {
+          "option_id": "c1",
+          "label": "FIRST BLOCK original",
+          "score": 1,
+          "reason": "Preserves requested script"
+        },
+        {
+          "option_id": "c2",
+          "label": "Intimate alternative",
+          "score": 0.5,
+          "reason": "Alternative treatment"
+        },
+        {
+          "option_id": "c3",
+          "label": "Aerial alternative",
+          "score": 0.5,
+          "reason": "Alternative treatment"
+        }
+      ],
+      "selected": "c1",
+      "reason": "User asked for old script",
+      "user_approved": true
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "motion_commitment",
+      "subject": "Motion-led quality gate",
+      "options_considered": [
+        {
+          "option_id": "true-motion",
+          "label": "Only real moving video for story beats",
+          "score": 1,
+          "reason": "Required for cinema"
+        },
+        {
+          "option_id": "still",
+          "label": "Still-led fallback",
+          "score": 0,
+          "reason": "Previously rejected",
+          "rejected_because": "Not permitted"
+        }
+      ],
+      "selected": "true-motion",
+      "reason": "User feedback on V4",
+      "user_approved": true
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "budget_tradeoff",
+      "subject": "Generation spending",
+      "options_considered": [
+        {
+          "option_id": "zero",
+          "label": "No paid API authorization",
+          "score": 1,
+          "reason": "No budget approved and user uses free Kaggle"
+        }
+      ],
+      "selected": "zero",
+      "reason": "Do not spend without user authorization",
+      "user_approved": false
+    }
+  ]
+}
