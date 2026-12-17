@@ -125,7 +125,8 @@ def render(image_path, preset="draft", seed=20261218, project=PROJECT, overwrite
                 width=spec["width"], height=spec["height"], num_frames=spec["num_frames"],
                 frame_rate=spec["fps"], num_inference_steps=spec["steps"],
                 guidance_scale=3.0, decode_timestep=0.05, decode_noise_scale=0.025,
-                generator=torch.Generator(device="cpu").manual_seed(seed),
+                # LTX adds decode noise with torch.randn on the execution device.
+                generator=torch.Generator(device="cuda:0").manual_seed(seed),
                 output_type="pil",
             ).frames[0]
         if len(frames) < spec["duration"] * spec["fps"]:
